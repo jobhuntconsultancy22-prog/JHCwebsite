@@ -22,6 +22,7 @@ export default function SiteFooter() {
             <ul className="foot-links">
               <li><Link href="/about">About us</Link></li>
               <li><Link href="/services">Services</Link></li>
+              <li><Link href="/services/software-development">Web &amp; software</Link></li>
               <li><Link href="/jobs">Job search</Link></li>
               <li><Link href="/contact">Contact</Link></li>
             </ul>
@@ -37,6 +38,7 @@ export default function SiteFooter() {
         </div>
         <div className="foot-bottom">
           <span>&copy; {new Date().getFullYear()} Job Hunt Consultancy. All rights reserved.</span>
+          <Link href="/privacy/kshema-bandhu">Kshema Bandhu privacy policy</Link>
           <span>jobhuntconsultancy.in</span>
         </div>
       </div>

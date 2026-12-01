@@ -1249,3 +1249,47 @@ table.data-table select {
 @media (max-width: 760px) {
   .tilt-card { transition: none; } /* skip on touch — no meaningful hover state */
 }
+
+/* ============================================================
+   Policy / long-form legal pages (e.g. /privacy/kshema-bandhu)
+   ============================================================ */
+.policy-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 56px;
+  align-items: start;
+}
+.policy-toc { position: sticky; top: 96px; }
+.policy-toc-title {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--forest-deep);
+  margin-bottom: 12px;
+}
+.policy-toc ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.policy-toc a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+.policy-toc a:hover { color: var(--forest); text-decoration: underline; }
+.policy-body { max-width: 720px; }
+.policy-body h2 {
+  font-size: 1.4rem;
+  margin: 44px 0 12px;
+  scroll-margin-top: 96px;
+}
+.policy-body h2:first-child { margin-top: 0; }
+.policy-body p, .policy-body li, .policy-body address {
+  color: var(--ink-soft);
+  line-height: 1.75;
+  font-style: normal;
+}
+.policy-body ul { padding-left: 20px; margin: 0 0 1em; }
+.policy-body li { margin-bottom: 8px; }
+.policy-body a { color: var(--forest); font-weight: 600; }
+.policy-body address { margin-bottom: 1em; }
+@media (max-width: 900px) {
+  .policy-layout { grid-template-columns: 1fr; gap: 32px; }
+  .policy-toc { position: static; }
+}

@@ -6,8 +6,10 @@ export default async function sitemap() {
     { url: `${SITE_URL}/`, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}/about`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/services`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/services/software-development`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/jobs`, changeFrequency: "daily", priority: 0.9 },
-    { url: `${SITE_URL}/contact`, changeFrequency: "monthly", priority: 0.6 }
+    { url: `${SITE_URL}/contact`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE_URL}/privacy/kshema-bandhu`, changeFrequency: "yearly", priority: 0.3 }
   ].map((entry) => ({ ...entry, lastModified: new Date() }));
 
   let jobPages = [];

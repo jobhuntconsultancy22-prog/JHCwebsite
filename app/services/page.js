@@ -68,11 +68,15 @@ export default function ServicesPage() {
               <h3>Web & Software Services</h3>
               <p>Digital tools built around how your business actually runs.</p>
               <ul className="check-list">
-                <li>Business websites and landing pages</li>
-                <li>Custom web and mobile applications</li>
+                <li>Website design and development, including business sites and landing pages</li>
+                <li>Web-based applications: portals, dashboards, CRMs and booking systems</li>
+                <li>Android apps (iOS too, if you need it)</li>
                 <li>Internal tools and process automation</li>
                 <li>Ongoing support and maintenance</li>
               </ul>
+              <Link href="/services/software-development" style={{ display: "inline-block", marginTop: 18, color: "var(--forest)", fontWeight: 700, textDecoration: "none" }}>
+                See what we build &rarr;
+              </Link>
             </div>
           </div>
         </div>

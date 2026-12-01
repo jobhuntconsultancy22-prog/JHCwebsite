@@ -94,7 +94,10 @@ export default function HomePage() {
               <div className="card reveal reveal-4">
                 <span className="num">04</span>
                 <h3>Web & Software Services</h3>
-                <p>Websites, apps and business tools built for the way you actually work.</p>
+                <p>Website design, web-based applications and Android apps, built for the way you actually work.</p>
+                <Link href="/services/software-development" style={{ marginTop: 14, color: "var(--forest)", fontWeight: 700, textDecoration: "none" }}>
+                  See what we build &rarr;
+                </Link>
               </div>
             </TiltCard>
           </div>
